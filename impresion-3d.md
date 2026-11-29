@@ -90,7 +90,11 @@ Modelé la punta y la parte trasera de la flecha. Ajusté las medidas del eje y 
 
 ### C. Comparación de impresoras
 
-La primera impresora me pareció muy sencilla de usar. Pude configurar la impresión y enviarla desde mi Mac. Además, me tranquilizó poder monitorearla por la cámara.
+La primera impresora me pareció muy sencilla de usar, ya que pude configurar la impresión y enviarla directamente desde mi Mac. Además, me tranquilizó poder monitorear el proceso mediante su cámara. Considero que imprime los diseños con mucha precisión y que no requiere tantos soportes.
+
+Por otro lado, la segunda impresora también fue sencilla de utilizar. Descargamos los archivos en una memoria USB, la insertamos en la computadora que se encontraba al lado de la impresora, cargamos los diseños y los mandamos a imprimir.
+
+Aunque ambas impresoras son sencillas de utilizar, personalmente me agradó más la primera, la Bambu Lab X1 Carbon, porque considero que las impresiones tuvieron mayor calidad, precisión y nivel de detalle.
 
 ## Diseño de IA
 
