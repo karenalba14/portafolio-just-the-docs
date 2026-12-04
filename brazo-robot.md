@@ -97,3 +97,12 @@ Comprobamos que el brazo se movía mediante los servomotores. Con el tiempo que 
 Nuestro principal error fue pasar por alto que las especificaciones exigían fabricar el brazo mediante corte láser. Elegimos la impresión 3D con la intención de optimizar el diseño, pero esa decisión aumentó la complejidad del proyecto y el tiempo de fabricación.
 
 Aprendimos a verificar los requerimientos antes de diseñar, validar las dimensiones de los componentes y realizar pruebas en cada etapa. Si repitiéramos el proyecto, aplicaríamos el corte láser desde el inicio y planificaríamos los tiempos de fabricación y prueba.
+
+## Video final
+
+Y entonces, después de todos los aprendizajes que tuvimos, logramos hacer que nuestro robot se moviera.
+
+<video controls playsinline preload="metadata" style="max-width:100%;max-height:480px;">
+  <source src="{{ '/assets/brazo-robot/video-final.mp4' | relative_url }}" type="video/mp4">
+  <a href="{{ '/assets/brazo-robot/video-final.mp4' | relative_url }}">Ver el video final</a>
+</video>
