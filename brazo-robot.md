@@ -73,7 +73,10 @@ En la etapa final, añadimos un mecanismo de agarre fabricado mediante corte lá
 
 {% assign evidencia = site.static_files | where: "path", "/assets/brazo-robot/gripper.jpeg" | first %}
 {% if evidencia %}
-![Gripper de MDF]({{ '/assets/brazo-robot/gripper.jpeg' | relative_url }})
+<figure style="margin:1rem 0;">
+  <img src="{{ '/assets/brazo-robot/gripper.jpeg' | relative_url }}" alt="Gripper experimental de MDF montado en el brazo robótico.">
+  <figcaption>Gripper experimental de MDF montado en el brazo robótico.</figcaption>
+</figure>
 {% endif %}
 
 ## Resultados
