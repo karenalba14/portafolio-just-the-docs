@@ -30,13 +30,46 @@ Preparamos las cuatro piezas en Creality Print con una boquilla de 0.4 mm.
 
 Durante el primer ensamblaje, identificamos que las dimensiones de algunas piezas dificultaban el montaje de los componentes. Por ello, corregimos el diseño y volvimos a imprimir las piezas.
 
+<div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/primera-version-ensamblaje.jpg' | relative_url }}" alt="Primera versión del brazo robótico durante el ensamblaje." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Primera versión del brazo robótico durante el ensamblaje.</figcaption>
+  </figure>
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/primera-version-pinza.jpg' | relative_url }}" alt="Primera versión del brazo con el mecanismo de agarre integrado." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Primera versión del brazo con el mecanismo de agarre integrado.</figcaption>
+  </figure>
+</div>
+
 ## Segunda versión del brazo robótico
 
 En el segundo ensamblaje, comprobamos que las piezas corregidas facilitaban el montaje y mejoraban el ajuste de los servomotores en la estructura.
 
+<div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/segunda-version-soporte.jpg' | relative_url }}" alt="Montaje del servomotor en el soporte de la base." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Montaje del servomotor en el soporte de la base.</figcaption>
+  </figure>
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/segunda-version-articulacion.jpg' | relative_url }}" alt="Integración del servomotor en una de las articulaciones." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Integración del servomotor en una de las articulaciones.</figcaption>
+  </figure>
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/segunda-version-base.jpg' | relative_url }}" alt="Montaje del servomotor dentro de la base circular." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Montaje del servomotor dentro de la base circular.</figcaption>
+  </figure>
+</div>
+
 ## Fabricación del gripper experimental
 
 En la etapa final, añadimos un mecanismo de agarre fabricado mediante corte láser en MDF. Incorporamos engranajes y elementos articulados para abrir y cerrar la pinza.
+
+<div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
+  <figure style="flex:1 1 145px; max-width:230px; margin:0;">
+    <img src="{{ '/assets/brazo-robot/gripper-piezas-mdf.jpg' | relative_url }}" alt="Componentes del mecanismo de agarre cortados en MDF antes del ensamblaje." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Componentes del mecanismo de agarre cortados en MDF antes del ensamblaje.</figcaption>
+  </figure>
+</div>
 
 {% assign evidencia = site.static_files | where: "path", "/assets/brazo-robot/gripper.jpeg" | first %}
 {% if evidencia %}
