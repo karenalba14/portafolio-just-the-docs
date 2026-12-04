@@ -67,11 +67,9 @@ Fabricamos un primer mecanismo de agarre mediante corte láser en MDF. Incorpora
 <div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
   <figure style="flex:1 1 145px; max-width:230px; margin:0;">
     <img src="{{ '/assets/brazo-robot/gripper-piezas-mdf.jpg' | relative_url }}" alt="Componentes del primer gripper de MDF antes del ensamblaje." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
-    <figcaption style="margin-top:.5rem;">Componentes del primer gripper de MDF antes del ensamblaje.</figcaption>
+    <figcaption style="margin-top:.5rem;">Piezas del primer gripper de MDF. Este gripper se rompió y por eso fabricamos uno experimental.</figcaption>
   </figure>
 </div>
-
-El primer gripper se rompió. Por ese motivo, fabricamos un gripper experimental y lo montamos en el brazo robótico.
 
 {% assign evidencia = site.static_files | where: "path", "/assets/brazo-robot/gripper.jpeg" | first %}
 {% if evidencia %}
