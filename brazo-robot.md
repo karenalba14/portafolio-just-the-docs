@@ -62,14 +62,16 @@ En el segundo ensamblaje, comprobamos que las piezas corregidas facilitaban el m
 
 ## Fabricación del gripper experimental
 
-En la etapa final, añadimos un mecanismo de agarre fabricado mediante corte láser en MDF. Incorporamos engranajes y elementos articulados para abrir y cerrar la pinza.
+Fabricamos un primer mecanismo de agarre mediante corte láser en MDF. Incorporamos engranajes y elementos articulados para abrir y cerrar la pinza.
 
 <div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
   <figure style="flex:1 1 145px; max-width:230px; margin:0;">
-    <img src="{{ '/assets/brazo-robot/gripper-piezas-mdf.jpg' | relative_url }}" alt="Componentes del mecanismo de agarre cortados en MDF antes del ensamblaje." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
-    <figcaption style="margin-top:.5rem;">Componentes del mecanismo de agarre cortados en MDF antes del ensamblaje.</figcaption>
+    <img src="{{ '/assets/brazo-robot/gripper-piezas-mdf.jpg' | relative_url }}" alt="Componentes del primer gripper de MDF antes del ensamblaje." loading="lazy" style="display:block; width:100%; aspect-ratio:3 / 4; object-fit:contain;">
+    <figcaption style="margin-top:.5rem;">Componentes del primer gripper de MDF antes del ensamblaje.</figcaption>
   </figure>
 </div>
+
+El primer gripper se rompió. Por ese motivo, fabricamos un gripper experimental y lo montamos en el brazo robótico.
 
 {% assign evidencia = site.static_files | where: "path", "/assets/brazo-robot/gripper.jpeg" | first %}
 {% if evidencia %}
@@ -81,7 +83,7 @@ En la etapa final, añadimos un mecanismo de agarre fabricado mediante corte lá
 
 ## Resultados
 
-Comprobamos que el brazo se movía mediante los servomotores. El mecanismo de agarre se rompió y, debido al tiempo disponible entre las entregas de otros proyectos, no pudimos realizar la prueba con la pelota.
+Comprobamos que el brazo se movía mediante los servomotores. Con el tiempo que teníamos entre las entregas de otros proyectos, no pudimos realizar la prueba de agarre con la pelota.
 
 {% assign evidencia = site.static_files | where: "path", "/assets/brazo-robot/funcionamiento.mp4" | first %}
 {% if evidencia %}
